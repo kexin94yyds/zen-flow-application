@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.zenflow.app",
+  "productName": "Zen Flow",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist-electron/**/*",
+    "out/**/*"
+  ],
+  "mac": {
+    "target": "dmg",
+    "icon": "build/icon.icns",
+    "category": "public.app-category.productivity"
+  },
+  "dmg": {
+    "title": "Zen Flow",
+    "icon": "build/icon.icns"
+  }
+}
